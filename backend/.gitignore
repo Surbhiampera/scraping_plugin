@@ -39,5 +39,5 @@ pgdata/
 *.log
 governance-platform
 node_modules
-.env.example
 *.env
+!.env.example
